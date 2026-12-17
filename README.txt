@@ -19,3 +19,9 @@ Important limits:
 - NDA permission requirements still apply. Client names, screenshots, project links, and experience entries remain in this version; their publication has not been cleared.
 
 Reference: https://developers.google.com/search/docs/crawling-indexing/block-indexing
+
+LATEST UPDATE
+Upload index.html, style.css, assets/, 404.html and robots.txt to your domain root. Keep this README local.
+All HTML pages in this package contain noindex. robots.txt discourages crawling screenshot files under /assets/ but deliberately allows HTML to be fetched. If deploying in a subdirectory, adapt the robots.txt paths and place robots.txt at the domain root.
+The contact email is revealed only on click and is not stored as a literal email address or mailto link in the initial HTML. This is obfuscation, not secrecy: scripts and determined scrapers can reconstruct it.
+Noindex cannot control the public GitHub repository, previous copies, or third-party caches.

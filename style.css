@@ -137,3 +137,5 @@ footer{gap:12px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 *{transition:none!important}
 }
+
+.reveal-email{font-family:inherit;background:none;color:inherit;border:0;border-bottom:1px solid #718063;cursor:pointer;text-align:left}.reveal-email:focus-visible{outline:3px solid var(--green);outline-offset:6px}.reveal-email[hidden]{display:none}

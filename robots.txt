@@ -1,0 +1,5 @@
+# Keep HTML crawlable so search engines can read noindex.
+# For deployment at markallena312.github.io (domain root).
+User-agent: *
+Disallow: /assets/
+Disallow: /README.txt
